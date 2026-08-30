@@ -1,0 +1,19 @@
+{
+  "name": "sauce-demo-playwright-pom",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test -c sauce-demo-playwright-pom/playwright.config.ts",
+    "test:headed": "playwright test -c sauce-demo-playwright-pom/playwright.config.ts --headed",
+    "report": "playwright show-report sauce-demo-playwright-pom/playwright-report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.62.1",
+    "@types/node": "^26.4.0"
+  }
+}

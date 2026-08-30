@@ -1,0 +1,21 @@
+{
+  "name": "sauce-demo-playwright-pom",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple production-grade Playwright TypeScript POM framework for Sauce Demo",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:smoke": "playwright test --grep @smoke",
+    "test:regression": "playwright test --grep @regression",
+    "report": "playwright show-report",
+    "typecheck": "tsc --noEmit",
+    "install:browsers": "playwright install --with-deps"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.55.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
